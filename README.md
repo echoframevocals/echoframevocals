@@ -16,5 +16,5 @@ Python automation and API developer based in Morocco, working remotely.
 Small, tested, documented deliverables. No copied code presented as original work. AI assistance is disclosed where it materially contributes.
 
 ## Contact
-- Email: jbiougra@gmail.com
+- Email: empiredistribution01@gmail.com
 - Location: Morocco (remote)
